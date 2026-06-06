@@ -1,0 +1,209 @@
+{
+  "version": 1,
+  "generatedAt": "2026-01-01T00:00:00.000Z",
+  "repository": {
+    "id": "woof-store-main",
+    "name": "Woof Store",
+    "description": "Official WoofOS app repository"
+  },
+  "apps": [
+    {
+      "id": "com.woofos.notes",
+      "name": "Woof Notes",
+      "developer": "WoofOS",
+      "category": "Productivity",
+      "description": "Local notes with search, export, and safe appData storage.",
+      "longDescription": "Local notes with search, export, and safe appData storage. It is packaged as a standalone WoofOS app and installed directly by Woof Store without opening Package Installer.",
+      "version": "1.0.0",
+      "size": "3 KB",
+      "packageUrl": "../packages/woof-notes.woofpkg",
+      "iconUrl": "../icons/woof-notes.svg",
+      "screenshots": [
+        "../screenshots/woof-notes-1.svg",
+        "../screenshots/woof-notes-2.svg"
+      ],
+      "permissions": [
+        "appdata.read",
+        "appdata.write",
+        "notifications.send"
+      ],
+      "keywords": [
+        "notes",
+        "text",
+        "productivity"
+      ],
+      "changelog": [
+        "Initial release",
+        "Local notes",
+        "Export support"
+      ],
+      "sha256": "355924f2b92bc94ae07ff9db2176def382dc6385d2debe9ea7a839524d7f4edc",
+      "featured": true
+    },
+    {
+      "id": "com.woofos.paint",
+      "name": "Woof Paint",
+      "developer": "WoofOS",
+      "category": "Creativity",
+      "description": "Canvas drawing with saved strokes and SVG export.",
+      "longDescription": "Canvas drawing with saved strokes and SVG export. It is packaged as a standalone WoofOS app and installed directly by Woof Store without opening Package Installer.",
+      "version": "1.0.0",
+      "size": "3 KB",
+      "packageUrl": "../packages/woof-paint.woofpkg",
+      "iconUrl": "../icons/woof-paint.svg",
+      "screenshots": [
+        "../screenshots/woof-paint-1.svg",
+        "../screenshots/woof-paint-2.svg"
+      ],
+      "permissions": [
+        "appdata.read",
+        "appdata.write",
+        "dialog.open"
+      ],
+      "keywords": [
+        "paint",
+        "drawing",
+        "canvas"
+      ],
+      "changelog": [
+        "Initial release",
+        "Saved strokes",
+        "SVG export"
+      ],
+      "sha256": "d7f80b6ac890abcdba255ce057faece30001a5836303b0180f6c2b071791b7bf",
+      "featured": true
+    },
+    {
+      "id": "com.woofos.code",
+      "name": "Woof Code",
+      "developer": "WoofOS",
+      "category": "Developer",
+      "description": "Small local code scratchpad with appData drafts.",
+      "longDescription": "Small local code scratchpad with appData drafts. It is packaged as a standalone WoofOS app and installed directly by Woof Store without opening Package Installer.",
+      "version": "1.0.0",
+      "size": "3 KB",
+      "packageUrl": "../packages/woof-code.woofpkg",
+      "iconUrl": "../icons/woof-code.svg",
+      "screenshots": [
+        "../screenshots/woof-code-1.svg",
+        "../screenshots/woof-code-2.svg"
+      ],
+      "permissions": [
+        "appdata.read",
+        "appdata.write",
+        "clipboard.write"
+      ],
+      "keywords": [
+        "code",
+        "editor",
+        "developer"
+      ],
+      "changelog": [
+        "Initial release",
+        "Draft persistence",
+        "Copy snippets"
+      ],
+      "sha256": "39df9ae84a88a8a47c07665fd39e481dcc32b73790696e9fd0e1637eecfc43b4",
+      "featured": false
+    },
+    {
+      "id": "com.woofos.music",
+      "name": "Woof Music",
+      "developer": "WoofOS",
+      "category": "Media",
+      "description": "Local playlist notes and playback queue mock-free organizer.",
+      "longDescription": "Local playlist notes and playback queue mock-free organizer. It is packaged as a standalone WoofOS app and installed directly by Woof Store without opening Package Installer.",
+      "version": "1.0.0",
+      "size": "3 KB",
+      "packageUrl": "../packages/woof-music.woofpkg",
+      "iconUrl": "../icons/woof-music.svg",
+      "screenshots": [
+        "../screenshots/woof-music-1.svg",
+        "../screenshots/woof-music-2.svg"
+      ],
+      "permissions": [
+        "appdata.read",
+        "appdata.write",
+        "audio.playback"
+      ],
+      "keywords": [
+        "music",
+        "playlist",
+        "media"
+      ],
+      "changelog": [
+        "Initial release",
+        "Playlist metadata",
+        "Queue notes"
+      ],
+      "sha256": "09aaab6e065cf92dcfb6e73b24f9d021f3331d614c0de2f042f3e34bfd7c829d",
+      "featured": false
+    },
+    {
+      "id": "com.woofos.tasks",
+      "name": "Tasks",
+      "developer": "WoofOS",
+      "category": "Productivity",
+      "description": "Checklist tasks stored locally through WoofOS appData.",
+      "longDescription": "Checklist tasks stored locally through WoofOS appData. It is packaged as a standalone WoofOS app and installed directly by Woof Store without opening Package Installer.",
+      "version": "1.0.0",
+      "size": "3 KB",
+      "packageUrl": "../packages/tasks.woofpkg",
+      "iconUrl": "../icons/tasks.svg",
+      "screenshots": [
+        "../screenshots/tasks-1.svg",
+        "../screenshots/tasks-2.svg"
+      ],
+      "permissions": [
+        "appdata.read",
+        "appdata.write",
+        "notifications.send"
+      ],
+      "keywords": [
+        "tasks",
+        "todo",
+        "productivity"
+      ],
+      "changelog": [
+        "Initial release",
+        "Local task list",
+        "Completion state"
+      ],
+      "sha256": "aba7a1af4a2f85164fa7edd34826da3a9454a98270c957e056ae57e84e3733cb",
+      "featured": false
+    },
+    {
+      "id": "com.woofos.weather",
+      "name": "Weather",
+      "developer": "WoofOS",
+      "category": "Utilities",
+      "description": "Manual weather journal with optional network permission for future providers.",
+      "longDescription": "Manual weather journal with optional network permission for future providers. It is packaged as a standalone WoofOS app and installed directly by Woof Store without opening Package Installer.",
+      "version": "1.0.0",
+      "size": "3 KB",
+      "packageUrl": "../packages/weather.woofpkg",
+      "iconUrl": "../icons/weather.svg",
+      "screenshots": [
+        "../screenshots/weather-1.svg",
+        "../screenshots/weather-2.svg"
+      ],
+      "permissions": [
+        "appdata.read",
+        "appdata.write",
+        "network.access"
+      ],
+      "keywords": [
+        "weather",
+        "journal",
+        "utilities"
+      ],
+      "changelog": [
+        "Initial release",
+        "Manual location",
+        "Offline notes"
+      ],
+      "sha256": "944792a6bdc970fe71f1d45a2e101061e5cd4ba5df94b8d1b9e652faf7be34d1",
+      "featured": false
+    }
+  ]
+}
