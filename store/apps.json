@@ -37,7 +37,7 @@
         "Local notes",
         "Export support"
       ],
-      "sha256": "355924f2b92bc94ae07ff9db2176def382dc6385d2debe9ea7a839524d7f4edc",
+      "sha256": "56fdf364af43cb0fb363b024dc29193e3403261a099f99aafceb9e5ba51fe761",
       "featured": true
     },
     {
@@ -70,7 +70,7 @@
         "Saved strokes",
         "SVG export"
       ],
-      "sha256": "d7f80b6ac890abcdba255ce057faece30001a5836303b0180f6c2b071791b7bf",
+      "sha256": "bdbb702041f96c7049f50eb80f92db87803ce8e81f7c3fbca2aec07e1dc0e83b",
       "featured": true
     },
     {
@@ -103,7 +103,7 @@
         "Draft persistence",
         "Copy snippets"
       ],
-      "sha256": "39df9ae84a88a8a47c07665fd39e481dcc32b73790696e9fd0e1637eecfc43b4",
+      "sha256": "bf419b990b8ad3eddadf6b67ea6a0eb38288cff0005d0ebb276598cd762a6cb8",
       "featured": false
     },
     {
@@ -136,7 +136,7 @@
         "Playlist metadata",
         "Queue notes"
       ],
-      "sha256": "09aaab6e065cf92dcfb6e73b24f9d021f3331d614c0de2f042f3e34bfd7c829d",
+      "sha256": "2e38c5cb2db2fdba7f7ff204225f9f1aa0b77a7c9c0e62d76f6e4c54dfc5aa33",
       "featured": false
     },
     {
@@ -169,7 +169,7 @@
         "Local task list",
         "Completion state"
       ],
-      "sha256": "aba7a1af4a2f85164fa7edd34826da3a9454a98270c957e056ae57e84e3733cb",
+      "sha256": "7c9a8988352e20d4055ec7e1395545f6b0c7d80ceb5197380c66c15accdcc65e",
       "featured": false
     },
     {
@@ -202,7 +202,7 @@
         "Manual location",
         "Offline notes"
       ],
-      "sha256": "944792a6bdc970fe71f1d45a2e101061e5cd4ba5df94b8d1b9e652faf7be34d1",
+      "sha256": "197eb223f030c111800a3ecae8c092bed6aa95691b712eab60c13f7c85f52117",
       "featured": false
     }
   ]
