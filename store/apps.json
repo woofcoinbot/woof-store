@@ -177,8 +177,8 @@
       "name": "Weather",
       "developer": "WoofOS",
       "category": "Utilities",
-      "description": "Manual weather journal with optional network permission for future providers.",
-      "longDescription": "Manual weather journal with optional network permission for future providers. It is packaged as a standalone WoofOS app and installed directly by Woof Store without opening Package Installer.",
+      "description": "Saved locations and local weather notes with real provider-ready permissions.",
+      "longDescription": "Saved locations and local weather notes with real provider-ready permissions. It is packaged as a standalone WoofOS app and installed directly by Woof Store without opening Package Installer.",
       "version": "1.0.0",
       "size": "3 KB",
       "packageUrl": "../packages/weather.woofpkg",
@@ -199,10 +199,10 @@
       ],
       "changelog": [
         "Initial release",
-        "Manual location",
-        "Offline notes"
+        "Saved location",
+        "Provider-ready network permission"
       ],
-      "sha256": "44395ea8f6d7c6caf708f76bb9a30e4c73070a544e780b9fb8bdbb96c0e3eb1e",
+      "sha256": "c1ddac5526e662ecdb65e03af5b7dc0c155250eff91db706ddca3328eda8ac8a",
       "featured": false
     }
   ]
